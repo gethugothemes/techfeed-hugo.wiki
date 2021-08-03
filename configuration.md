@@ -2,7 +2,7 @@
 
 You will see  `params.toml` `config.toml` and  `menu.toml` file in the `exampleSite folder`. <br>
 
-** `params.toml` which gives you the ability to configure your site, such as changing  `logo, Favicon`. <br> **
+**`params.toml` which gives you the ability to configure your site, such as changing  `logo, Favicon`. <br>**
 
 ## Default configuration
 
@@ -45,7 +45,7 @@ copyright = "Copyright  &copy; 2021, All rights reserved. <br> Design & Develop 
 ```
 
 
-** You will see `config.toml`file in the `exampleSite folder`. which gives you the ability to configure your site, such as changing `site title name, theme name`.  **
+**You will see `config.toml`file in the `exampleSite folder`. which gives you the ability to configure your site, such as changing `site title name, theme name`.**
 
 ### Changing site title
 ```
@@ -56,7 +56,7 @@ title = "Techfeed - Personal Blog Template"
 theme = "techfeed"
 ```
 
-** `menus.toml` gives you the ability to configure your site, such as `site title name, theme name`. **
+**`menus.toml` gives you the ability to configure your site, such as `site title name, theme name`.**
 
 ### Navigation
 Navigation is a loop item, so you can add more menu items by copying its loop, or you can remove it also.
@@ -68,7 +68,7 @@ Navigation loop starts with `[[menu.main]]` heading.
 - weight is for your navigation sorting, the smaller number weight will show first.
 - For dropdown menu you need to add another attribute called hasChildren = true and remove URL. then give 1 tab space for understanding Hugo that is a children's menu item. Then copy and paste this [[menu.main]] again, then give the parent = attribute here. parent name should be the dropdown item name, then give the page name and URL.
 
-** In this root folder you will see a file called config.toml. which gives you the ability to add third party plugins from here very easily. **
+**In this root folder you will see a file called config.toml. which gives you the ability to add third party plugins from here very easily.**
 
 ### Plugins
 We used many third-party plugins to build a theme, such as `bootstrap`, `jQuery`, `icon pack `etc. To maintain plugins easily, we build a custom loop, so the user can easily understand which plugins we used, or add more plugins in this loop.
