@@ -1,6 +1,6 @@
 ## Site configuration
 
-You will see a params.toml file in the exampleSite folder. Which gives you the ability to configure your site, such as changing logo, favicon etc.
+You will see a `params.toml` file in the exampleSite folder. Which gives you the ability to configure your site, such as changing logo, favicon etc.
 
 ## Default configuration
 
