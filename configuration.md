@@ -44,7 +44,7 @@ copyright = "Copyright  &copy; 2021, All rights reserved. <br> Design & Develop 
 ```
 
 ### **`config.toml`**
-You will see `config.toml`file in the `exampleSite folder`. which gives you the ability to configure your site, such as changing `site title name, theme name`.
+ `config.toml` file  gives you the ability to configure your site, such as changing `site title name, theme name`.
 
 ##### Changing site title
 ```
